@@ -1,0 +1,18 @@
+{
+  "services": {
+    "frontend": {
+      "root": "9_Project_Files/frontend",
+      "framework": "vite"
+    },
+    "backend": {
+      "root": "9_Project_Files/backend",
+      "framework": "fastapi"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
